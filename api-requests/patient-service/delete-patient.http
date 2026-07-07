@@ -1,0 +1,12 @@
+### GET request to example server
+DELETE http://localhost:8080/patients/813f247c-90af-44d5-8698-e08e2cbd5fa1
+Content-Type: application/json
+
+{
+  "address": "Banga111lore",
+  "dateofBirth": "2003-02-23",
+  "email": "bhushanr111kas55hyap@gmail.com",
+  "name": "Bhushan updated "
+}
+
+###
